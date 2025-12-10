@@ -1,55 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A → 1.0.0
+Added sections: All principles and sections specific to Physical AI & Humanoid Robotics project
+Removed sections: Template placeholders
+Modified principles: Created 6 specific principles based on project requirements
+Templates requiring updates: ✅ Updated .specify/memory/constitution.md
+Deferred items: TODO(RATIFICATION_DATE): Original adoption date needs to be set
+-->
+# Physical AI & Humanoid Robotics Book Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical Accuracy
+All robotics, ROS 2, Gazebo, Isaac Sim and AI concepts must be correct and sourced from official documentation. All technical claims must be factual and traceable to authoritative sources, with zero hallucination permitted in content creation.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Pedagogical Clarity
+Content must be readable for university-level students with Python + AI + foundational robotics background. All explanations must be clear, progressive, and build upon previously introduced concepts to ensure comprehension.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Code Integrity
+All code samples (ROS 2 Python nodes, URDF snippets, Gazebo configs, Isaac workflows, VLA pipelines) must be tested or verified syntactically. Every code example must be functional and properly formatted for student reproduction.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Cohesive Learning Path
+Book must follow a progressive skill-building structure from concepts → simulation → AI control → humanoid robot integration. Each module must logically connect to subsequent modules in the learning sequence.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Reproducibility
+Each module must include runnable examples or clear steps so learners can repeat results. All instructions must be complete and allow users to successfully reproduce the described outcomes without ambiguity.
 
-### [PRINCIPLE_6_NAME]
+### Docusaurus Compatibility
+All content must be structured as Docusaurus-compatible Markdown (.md or .mdx) and compile cleanly in the Docusaurus environment. The book must render properly with `npm start` and follow the framework's structural requirements.
 
+## Content Standards
+Documentation style must follow Docusaurus Markdown with fenced code blocks. Diagrams must use Mermaid.js or ASCII format (no external images unless provided). All technical references must come from official documentation (ROS 2, Gazebo, Unity, Nvidia Isaac).
 
-[PRINCIPLE__DESCRIPTION]
+## Development Constraints
+Book content must fit inside the existing folder: Book/docs. Output structure must follow the prescribed course modules in exact sequence: 1. Introduction to Physical AI, 2. Module 1: ROS 2, 3. Module 2: Gazebo + Unity, 4. Module 3: Nvidia Isaac, 5. Module 4: Vision-Language-Action, 6. Capstone: Autonomous Humanoid Robot. No external project creation is allowed - everything stays inside `Book/docs`.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Quality Assurance
+All technical content must be validated against official robotics documentation. Each module must be testable by following the provided instructions to run ROS 2, Gazebo, Isaac Sim examples. Content must be logically structured, thorough, and beginner-friendly.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all aspects of the Physical AI & Humanoid Robotics book development. All content must comply with these principles. Any deviations require explicit approval and documentation. Content creators must verify compliance with each principle before merging contributions.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE) | **Last Amended**: 2025-12-10

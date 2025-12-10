@@ -1,0 +1,8 @@
+{
+  "label": "URDF (Unified Robot Description Format)",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Creating and working with robot models using URDF."
+  }
+}

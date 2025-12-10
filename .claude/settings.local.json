@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir .specifyscripts /s)",
+      "Bash(dir .specify /s)",
+      "Bash(dir .specifyscripts)",
+      "Bash(mkdir -p history/prompts/constitution)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(mkdir -p \"Book-AI/docs/ros2\" \"Book-AI/docs/urdf\" \"Book-AI/docs/gazebo\" \"Book-AI/docs/isaac\" \"Book-AI/docs/fundamentals\")"
+    ]
+  }
+}
