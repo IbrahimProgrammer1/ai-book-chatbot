@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c:*)",
+      "Bash(python -m uvicorn app.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(timeout 10s curl -s http://localhost:8000/health)",
+      "Bash(curl -s \"http://localhost:8000/health?request=test\")",
+      "Bash(python -m uvicorn src.main:app --host 0.0.0.0 --port 8000)",
+      "Bash(timeout 5s curl -s \"http://localhost:8000/health?request=test\")",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8000)",
+      "Bash(tasklist)",
+      "Bash(findstr 5932)",
+      "Bash(curl -s \"http://localhost:8000/\")",
+      "Bash(curl -s \"http://localhost:8000/api/chat/query\" -X POST -H \"Content-Type: application/json\" -d \"{}\")",
+      "Bash(curl -s \"http://localhost:8000/api/chat/query\" -X POST -H \"Content-Type: application/json\" -d \"{\"\"content\"\":\"\"test question\"\", \"\"mode\"\":\"\"full-book\"\"}\")",
+      "Bash(curl -s \"http://localhost:8000/api/ingestion/index-content\" -X POST -H \"Content-Type: application/json\" -d \"{}\")",
+      "Bash(timeout 10s curl -s --max-time 5 \"http://localhost:8000/api/ingestion/index-content\" -X POST -H \"Content-Type: application/json\" -d \"{}\")",
+      "Bash(curl -s --max-time 5 \"http://localhost:8000/\")",
+      "Bash(taskkill /PID 5932 /F)",
+      "Bash(python -m uvicorn src.main:app --host 0.0.0.0 --port 8001)"
+    ]
+  }
+}
